@@ -120,7 +120,7 @@ const leadership = [
 
 const publications = [
   {
-    year: "2026",
+    year: "2027",
     type: "Journal",
     title:
       "Enhancing Disaster News Analysis With Ensembled Transformer Architecture for Disaster Entity Classification",
