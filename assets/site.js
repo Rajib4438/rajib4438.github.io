@@ -587,6 +587,8 @@ function renderHome() {
           ${linkButton("View all publications", "publications.html", "primary", "book")}
         </div>
       </div>
+    </section>
+
     <section class="section-band alt" id="home-cv-section">
       <div class="container container--cv-section">
         <div class="cv-display-row reveal">
@@ -1100,9 +1102,9 @@ function renderFooter() {
         <a class="footer-email-link" href="mailto:k.rajib4438@gmail.com">k.rajib4438@gmail.com</a>
         <a class="footer-email-link" href="mailto:khan.rajib4438@gmail.com">khan.rajib4438@gmail.com</a>
       </div>
+      <!-- Developer attribution: Rajib Khan -->
+      <p class="developer-credit footer-credit-final">Developed by <a href="${escapeHtml(profile.github)}" target="_blank" rel="noreferrer">Rajib Khan</a></p>
     </div>
-    <!-- Developer attribution: Rajib Khan -->
-    <p class="developer-credit footer-credit-final">Developed by <a href="${escapeHtml(profile.github)}" target="_blank" rel="noreferrer">Rajib Khan</a></p>
   `;
 }
 

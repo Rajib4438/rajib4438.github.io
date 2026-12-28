@@ -44,6 +44,8 @@ html {
 }
 
 body {
+  display: flex;
+  flex-direction: column;
   margin: 0;
   min-height: 100vh;
   background: var(--bg);
@@ -249,6 +251,7 @@ input {
 }
 
 .site-main {
+  flex: 1 0 auto;
   min-height: calc(100vh - var(--header-height));
 }
 
@@ -1075,12 +1078,20 @@ input {
 }
 
 .site-footer {
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+  width: 100%;
+  height: auto;
+  overflow: visible;
   padding: 38px 0;
-  border-top: 1px solid color-mix(in srgb, var(--surface) 66%, transparent);
-  background: color-mix(in srgb, var(--surface) 68%, transparent);
-  box-shadow: 0 -12px 32px color-mix(in srgb, var(--ink) 6%, transparent);
-  backdrop-filter: blur(20px) saturate(1.25);
-  -webkit-backdrop-filter: blur(20px) saturate(1.25);
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: 0 -12px 32px rgba(27, 31, 35, 0.06);
+}
+
+[data-theme="dark"] .site-footer {
+  box-shadow: 0 -12px 32px rgba(0, 0, 0, 0.24);
 }
 
 /* Single-Column Certificate Presentation */
@@ -1201,7 +1212,6 @@ input {
   grid-template-columns: 1.2fr 0.8fr;
   gap: 20px 40px;
   align-items: start;
-  padding-bottom: 24px;
 }
 
 .footer-left {
