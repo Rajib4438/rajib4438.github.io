@@ -120,6 +120,19 @@ const leadership = [
 
 const publications = [
   {
+    year: "2026",
+    type: "Journal",
+    title:
+      "Enhancing Disaster News Analysis With Ensembled Transformer Architecture for Disaster Entity Classification",
+    authors:
+      "Jeba, S. M., Aurpa, T. T., Oishe, T. T., Khan, R., Naima, S. A., Shaiyara, R., Ahmed, M. S., and Anwar, M. M.",
+    venue: "Engineering Reports, Wiley",
+    note: "Ensembled transformer architecture for classifying disaster entities in Bangla news text.",
+    link: "https://search.proquest.com/openview/e66ce126a6e20e6084372344308582a8/1?pq-origsite=gscholar&cbl=5066167",
+    scholarLink:
+      "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JC4pI4QAAAAJ&citation_for_view=JC4pI4QAAAAJ:Y0pCki6q_DkC"
+  },
+  {
     year: "2025",
     type: "Journal",
     title: "PROSHNO BINNASH: Contextual Multi-Label Question Answering Dataset for Low-Resource NLP",
@@ -730,12 +743,20 @@ function publicationItem(pub) {
       <p class="publication-meta">${escapeHtml(pub.authors)}</p>
       <p>${escapeHtml(pub.venue)}</p>
       <p>${escapeHtml(pub.note)}</p>
-      ${pub.link ? `
+      ${pub.link || pub.scholarLink ? `
         <div class="publication-links">
-          <a class="mini-link" href="${escapeHtml(pub.link)}" target="_blank" rel="noopener noreferrer">
-            ${icon("external-link")}
-            <span>View Paper</span>
-          </a>
+          ${pub.link ? `
+            <a class="mini-link" href="${escapeHtml(pub.link)}" target="_blank" rel="noopener noreferrer">
+              ${icon("external-link")}
+              <span>View Paper</span>
+            </a>
+          ` : ""}
+          ${pub.scholarLink ? `
+            <a class="mini-link" href="${escapeHtml(pub.scholarLink)}" target="_blank" rel="noopener noreferrer">
+              ${icon("scholar")}
+              <span>Google Scholar</span>
+            </a>
+          ` : ""}
         </div>
       ` : ""}
     </article>
